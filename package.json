@@ -1,0 +1,35 @@
+{
+  "name": "garmin-connect-2fa",
+  "version": "1.6.3",
+  "description": "Fork of garmin-connect with added support for MFA/2FA out of the box. Maintained by La JOJ for Kleaan_OS.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/la-joj/garmin-connect-2fa.git"
+  },
+  "keywords": [
+    "garmin",
+    "connect",
+    "scraper",
+    "mfa",
+    "2fa",
+    "authentication",
+    "api"
+  ],
+  "author": "La JOJ",
+  "license": "MIT",
+  "dependencies": {
+    "app-root-path": "^3.1.0",
+    "axios": "^1.5.1",
+    "crypto": "^1.0.1",
+    "form-data": "^4.0.0",
+    "lodash": "^4.17.21",
+    "luxon": "^3.4.3",
+    "oauth-1.0a": "^2.2.6",
+    "qs": "^6.11.2"
+  }
+}
